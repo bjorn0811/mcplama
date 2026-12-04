@@ -2258,6 +2258,32 @@
         "arcmira_feedback"
       ],
       "requirements": "Each user authorizes their own Arcmira account through OAuth. The endpoint requires HTTPS access to mcp.arcmira.com and api.arcmira.com; browser access to arcmira.com is needed for sign-in and consent. Catalog inspection may receive an OAuth challenge and is not a health check. Premium reads can start transcript generation and use plan credits or the account's configured on-demand budget; monitor alerts also consume credits. Review Arcmira's plan and budget limits before using these tools."
+    },
+    {
+      "id": "mcp-yellowstake-agent-desk",
+      "name": "Agent Desk",
+      "publisher": "Yellow Stake",
+      "description": "Check the rules before contacting a U.S. insurance lead. Agent Desk evaluates consent wording, caller-supplied Do Not Call results and proposed contact times, returning the applicable federal and state sources.",
+      "category": "General Tools",
+      "official": true,
+      "version": "2.0.0",
+      "docs_url": "https://yellowstake.com/tools/agent-desk",
+      "runtime": "remote",
+      "transport": "streamable_http",
+      "url": "https://yellowstake.com/mcp",
+      "auth_type": "none",
+      "auth_mode": "none",
+      "remote_auth": "none",
+      "tools": [
+        "check_lead_contact",
+        "check_lead_data",
+        "check_outreach_message",
+        "state_telemarketing_rules",
+        "check_calling_window",
+        "insurance_lead_cost",
+        "lookup_phone"
+      ],
+      "requirements": "Outbound HTTPS to yellowstake.com. No credentials, environment variables, or local filesystem access required. Hosted tools receive any lead fields you supply. Use only data you are authorized to share."
     }
   ]
 }
